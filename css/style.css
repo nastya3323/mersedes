@@ -24,82 +24,80 @@ html {
 /* Sections
  @mixin ========================================================================= */
 /**
- * Remove the margin in all browsers.
- */
+ * * Remove the margin in all browsers.
+ * */
 body {
   margin: 0;
 }
 
 /**
- * Render the `main` element consistently in IE.
- */
+ * * Render the `main` element consistently in IE.
+ * */
 main {
   display: block;
 }
 
 /**
- * Correct the font size and margin on `h1` elements within `section` and
- * `article` contexts in Chrome, Firefox, and Safari.
- */
+ * * Correct the font size and margin on `h1` elements within `section` and
+ * * `article` contexts in Chrome, Firefox, and Safari.
+ * */
 h1 {
   font-size: 2em;
   margin: 0.67em 0;
 }
 
 /* Grouping content
- @mixin ========================================================================= */
+ * ========================================================================== */
 /**
- * 1. Add the correct box sizing in Firefox.
- * 2. Show the overflow in Edge and IE.
- */
+ * * 1. Add the correct box sizing in Firefox.
+ * * 2. Show the overflow in Edge and IE.
+ * */
 hr {
-  -webkit-box-sizing: content-box;
-          box-sizing: content-box;
+  box-sizing: content-box;
   height: 0;
   overflow: visible;
 }
 
 /**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
+ * * 1. Correct the inheritance and scaling of font size in all browsers.
+ * * 2. Correct the odd `em` font sizing in all browsers.
+ * */
 pre {
   font-family: monospace, monospace;
   font-size: 1em;
 }
 
 /* Text-level semantics
- @mixin ========================================================================= */
+ * ========================================================================== */
 /**
- * Remove the gray background on active links in IE 10.
- */
+ * * Remove the gray background on active links in IE 10.
+ * */
 a {
   background-color: transparent;
 }
 
 /**
- * 1. Remove the bottom border in Chrome 57-
- * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
- */
+ * * 1. Remove the bottom border in Chrome 57-
+ * * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ * */
 abbr[title] {
   border-bottom: none;
   text-decoration: underline;
-  -webkit-text-decoration: underline dotted;
-          text-decoration: underline dotted;
+  text-decoration: underline dotted;
 }
 
 /**
- * Add the correct font weight in Chrome, Edge, and Safari.
- */
+ * * Add the correct font weight in Chrome, Edge, and Safari.
+ * */
 b,
 strong {
   font-weight: bolder;
 }
 
 /**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
+ * * 1. Correct the inheritance and scaling of font size in all browsers.
+ * * 2. Correct the odd `em` font sizing in all browsers.
+ * */
 code,
 kbd,
 samp {
@@ -108,16 +106,16 @@ samp {
 }
 
 /**
- * Add the correct font size in all browsers.
- */
+ * * Add the correct font size in all browsers.
+ * */
 small {
   font-size: 80%;
 }
 
 /**
- * Prevent `sub` and `sup` elements from affecting the line height in
- * all browsers.
- */
+ * * Prevent `sub` and `sup` elements from affecting the line height in
+ * * all browsers.
+ * */
 sub,
 sup {
   font-size: 75%;
@@ -135,20 +133,20 @@ sup {
 }
 
 /* Embedded content
- @mixin ========================================================================= */
+ * ========================================================================== */
 /**
- * Remove the border on images inside links in IE 10.
- */
+ * * Remove the border on images inside links in IE 10.
+ * */
 img {
   border-style: none;
 }
 
 /* Forms
- @mixin ========================================================================= */
+ * ========================================================================== */
 /**
- * 1. Change the font styles in all browsers.
- * 2. Remove the margin in Firefox and Safari.
- */
+ * * 1. Change the font styles in all browsers.
+ * * 2. Remove the margin in Firefox and Safari.
+ * */
 button,
 input,
 optgroup,
@@ -161,70 +159,69 @@ textarea {
 }
 
 /**
- * Show the overflow in IE.
- * 1. Show the overflow in Edge.
- */
+ * * Show the overflow in IE.
+ * * 1. Show the overflow in Edge.
+ * */
 button,
 input {
   overflow: visible;
 }
 
 /**
- * Remove the inheritance of text transform in Edge, Firefox, and IE.
- * 1. Remove the inheritance of text transform in Firefox.
- */
+ * * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * * 1. Remove the inheritance of text transform in Firefox.
+ * */
 button,
 select {
   text-transform: none;
 }
 
 /**
- * Correct the inability to style clickable types in iOS and Safari.
- */
+ * * Correct the inability to style clickable types in iOS and Safari.
+ * */
 button,
-[type="button"],
-[type="reset"],
-[type="submit"] {
+[type='button'],
+[type='reset'],
+[type='submit'] {
   -webkit-appearance: button;
 }
 
 /**
- * Remove the inner border and padding in Firefox.
- */
+ * * Remove the inner border and padding in Firefox.
+ * */
 button::-moz-focus-inner,
-[type="button"]::-moz-focus-inner,
-[type="reset"]::-moz-focus-inner,
-[type="submit"]::-moz-focus-inner {
+[type='button']::-moz-focus-inner,
+[type='reset']::-moz-focus-inner,
+[type='submit']::-moz-focus-inner {
   border-style: none;
   padding: 0;
 }
 
 /**
- * Restore the focus styles unset by the previous rule.
- */
+ * * Restore the focus styles unset by the previous rule.
+ * */
 button:-moz-focusring,
-[type="button"]:-moz-focusring,
-[type="reset"]:-moz-focusring,
-[type="submit"]:-moz-focusring {
+[type='button']:-moz-focusring,
+[type='reset']:-moz-focusring,
+[type='submit']:-moz-focusring {
   outline: 1px dotted ButtonText;
 }
 
 /**
- * Correct the padding in Firefox.
- */
+ * * Correct the padding in Firefox.
+ * */
 fieldset {
   padding: 0.35em 0.75em 0.625em;
 }
 
 /**
- * 1. Correct the text wrapping in Edge and IE.
- * 2. Correct the color inheritance from `fieldset` elements in IE.
- * 3. Remove the padding so developers are not caught out when they zero out
- *    `fieldset` elements in all browsers.
- */
+ * * 1. Correct the text wrapping in Edge and IE.
+ * * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * * 3. Remove the padding so developers are not caught out when they zero out
+ * *    `fieldset` elements in all browsers.
+ * */
 legend {
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
   color: inherit;
   display: table;
   max-width: 100%;
@@ -233,98 +230,94 @@ legend {
 }
 
 /**
- * Add the correct vertical alignment in Chrome, Firefox, and Opera.
- */
+ * * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ * */
 progress {
   vertical-align: baseline;
 }
 
 /**
- * Remove the default vertical scrollbar in IE 10+.
- */
+ * * Remove the default vertical scrollbar in IE 10+.
+ * */
 textarea {
   overflow: auto;
 }
 
 /**
- * 1. Add the correct box sizing in IE 10.
- * 2. Remove the padding in IE 10.
- */
-[type="checkbox"],
-[type="radio"] {
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+ * * 1. Add the correct box sizing in IE 10.
+ * * 2. Remove the padding in IE 10.
+ * */
+[type='checkbox'],
+[type='radio'] {
+  box-sizing: border-box;
   padding: 0;
 }
 
 /**
- * Correct the cursor style of increment and decrement buttons in Chrome.
- */
-[type="number"]::-webkit-inner-spin-button,
-[type="number"]::-webkit-outer-spin-button {
+ * * Correct the cursor style of increment and decrement buttons in Chrome.
+ * */
+[type='number']::-webkit-inner-spin-button,
+[type='number']::-webkit-outer-spin-button {
   height: auto;
 }
 
 /**
- * 1. Correct the odd appearance in Chrome and Safari.
- * 2. Correct the outline style in Safari.
- */
-[type="search"] {
+ * * 1. Correct the odd appearance in Chrome and Safari.
+ * * 2. Correct the outline style in Safari.
+ * */
+[type='search'] {
   -webkit-appearance: textfield;
   outline-offset: -2px;
 }
 
 /**
- * Remove the inner padding in Chrome and Safari on macOS.
- */
-[type="search"]::-webkit-search-decoration {
+ * * Remove the inner padding in Chrome and Safari on macOS.
+ * */
+[type='search']::-webkit-search-decoration {
   -webkit-appearance: none;
 }
 
 /**
- * 1. Correct the inability to style clickable types in iOS and Safari.
- * 2. Change font properties to `inherit` in Safari.
- */
+ * * 1. Correct the inability to style clickable types in iOS and Safari.
+ * * 2. Change font properties to `inherit` in Safari.
+ * */
 ::-webkit-file-upload-button {
   -webkit-appearance: button;
   font: inherit;
 }
 
 /* Interactive
- @mixin ========================================================================= */
-/*
- * Add the correct display in Edge, IE 10+, and Firefox.
- */
+ * ========================================================================== */
+/* * Add the correct display in Edge, IE 10+, and Firefox.
+ * */
 details {
   display: block;
 }
 
-/*
- * Add the correct display in all browsers.
- */
+/* * Add the correct display in all browsers.
+ * */
 summary {
   display: list-item;
 }
 
 /* Misc
- @mixin ========================================================================= */
+ * ========================================================================== */
 /**
- * Add the correct display in IE 10+.
- */
+ * * Add the correct display in IE 10+.
+ * */
 template {
   display: none;
 }
 
 /**
- * Add the correct display in IE 10.
- */
+ * * Add the correct display in IE 10.
+ * */
 [hidden] {
   display: none;
 }
 
 * {
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
@@ -369,7 +362,7 @@ a {
 
 .button {
   display: block;
-  background: linear-gradient(93.53deg, #ED3125 11.43%, #E8223A 80.79%);
+  background: linear-gradient(93.53deg, #ed3125 11.43%, #e8223a 80.79%);
   border: none;
   padding: 15px;
   font-weight: bold;
@@ -377,7 +370,6 @@ a {
   color: #ffffff;
   text-align: center;
 }
-
 .button:focus {
   outline: none;
 }
@@ -403,7 +395,6 @@ a {
   margin-top: -1px;
   width: 100%;
 }
-
 .input:focus {
   outline: none;
 }
@@ -412,44 +403,27 @@ a {
 .header {
   margin-bottom: 114px;
 }
-
 .header-wrapper {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  align-items: center;
+  justify-content: space-between;
   padding-top: 42px;
 }
-
 .header-main {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  align-items: center;
 }
-
 .header__logo {
   display: block;
   margin-right: 95px;
 }
 
 .menu-list {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
 }
-
 .menu-list__item {
   margin-right: 50px;
 }
-
 .menu-list__link {
   color: #ffffff;
   font-size: 18px;
@@ -468,10 +442,8 @@ a {
   width: 30px;
   height: 30px;
   border: none;
-  -webkit-transition: background-image 0.5s;
   transition: background-image 0.5s;
 }
-
 .humburger-menu-active {
   background-image: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='iso-8859-1'%3F%3E%3C!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In .SVG Version: 6.00 Build 0) --%3E%3C!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3E%3Csvg version='1.1' fill='%23ffffff' id='Capa_1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' x='0px' y='0px' width='348.333px' height='348.334px' viewBox='0 0 348.333 348.334' style='enable-background:new 0 0 348.333 348.334;' xml:space='preserve'%3E%3Cg%3E%3Cpath d='M336.559,68.611L231.016,174.165l105.543,105.549c15.699,15.705,15.699,41.145,0,56.85 c-7.844,7.844-18.128,11.769-28.407,11.769c-10.296,0-20.581-3.919-28.419-11.769L174.167,231.003L68.609,336.563 c-7.843,7.844-18.128,11.769-28.416,11.769c-10.285,0-20.563-3.919-28.413-11.769c-15.699-15.698-15.699-41.139,0-56.85 l105.54-105.549L11.774,68.611c-15.699-15.699-15.699-41.145,0-56.844c15.696-15.687,41.127-15.687,56.829,0l105.563,105.554 L279.721,11.767c15.705-15.687,41.139-15.687,56.832,0C352.258,27.466,352.258,52.912,336.559,68.611z'/%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3C/svg%3E%0A");
 }
@@ -479,19 +451,14 @@ a {
 /* main */
 .main-wrapper {
   position: relative;
-  background-image: url("../img/car/image-1.png");
+  background-image: url('../img/car/image-1.png');
   background-repeat: no-repeat;
   background-position: 90% 35%;
   background-size: 900px;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
   padding-bottom: 252px;
 }
-
 .main__title {
   margin: 0;
   font-weight: bold;
@@ -499,48 +466,42 @@ a {
   font-size: 120px;
   line-height: 1;
 }
-
 .main__descr {
   margin: 0 0 84px 0;
   max-width: 480px;
   font-size: 28px;
   opacity: 0.4;
 }
-
 .main__button {
   margin-bottom: 180px;
   max-width: 220px;
   display: block;
 }
-
 .main__scroll {
   display: block;
-  background-image: url("../img/icon/scroll.svg");
+  background-image: url('../img/icon/scroll.svg');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
   width: 40px;
   height: 60px;
 }
-
 .main__scroll:focus {
   outline: none;
 }
 
 .play {
   display: block;
-  background-image: url("../img/icon/play.svg");
+  background-image: url('../img/icon/play.svg');
   background-size: contain;
   background-repeat: no-repeat;
   padding-left: 30px;
   border: none;
-  color: #E8223A;
+  color: #e8223a;
 }
-
 .play:focus {
   outline: none;
 }
-
 .play__icon {
   margin-right: 13px;
 }
@@ -549,27 +510,17 @@ a {
 .design-wrapper {
   padding-bottom: 200px;
 }
-
 .design-block {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
 }
-
 .design__title {
   margin-bottom: 49px;
 }
-
 .design-list {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   margin-bottom: 33px;
 }
-
 .design-list__item {
   font-size: 24px;
   color: #ccc;
@@ -577,40 +528,30 @@ a {
   background-color: transparent;
   border-color: transparent;
 }
-
 .design-list__item + .design-list__item {
   margin-left: 50px;
 }
-
 .design-list__item_active {
   color: #ffffff;
   border-bottom: 2px solid #ffffff;
 }
-
 .design__descr {
   margin: 0 0 28px 0;
   font-size: 16px;
   line-height: 1.6;
 }
-
 .design-images {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
 }
-
 .design__img {
   display: block;
   width: 23%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 .more {
-  color: #E8223A;
+  color: #e8223a;
   font-size: 16px;
   padding: 5px;
   line-height: 1.6;
@@ -620,12 +561,8 @@ a {
 
 /* feature */
 .feature-wrapper {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
   background-image: url(../img/car/image-2.png);
   background-position: left;
   background-repeat: no-repeat;
@@ -633,22 +570,17 @@ a {
   padding-left: 50%;
   min-height: 550px;
 }
-
 .feature__img {
   width: 900px;
   min-width: 900px;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
-
 .feature__title {
   margin-bottom: 74px;
 }
-
 .feature-list {
   max-width: 571px;
 }
-
 .feature__link {
   color: #ffffff;
   background-color: transparent;
@@ -661,40 +593,25 @@ a {
   outline: none;
   background-size: 30px;
 }
-
 .feature__link_active {
   margin-bottom: 14px;
   background-image: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='iso-8859-1'%3F%3E%3C!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In .SVG Version: 6.00 Build 0) --%3E%3C!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3E%3Csvg version='1.1' id='Capa_1' fill='%23ffffff' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' x='0px' y='0px' width='451.847px' height='451.847px' viewBox='0 0 451.847 451.847' style='enable-background:new 0 0 451.847 451.847;' xml:space='preserve'%3E%3Cg%3E%3Cpath d='M225.923,354.706c-8.098,0-16.195-3.092-22.369-9.263L9.27,151.157c-12.359-12.359-12.359-32.397,0-44.751 c12.354-12.354,32.388-12.354,44.748,0l171.905,171.915l171.906-171.909c12.359-12.354,32.391-12.354,44.744,0 c12.365,12.354,12.365,32.392,0,44.751L248.292,345.449C242.115,351.621,234.018,354.706,225.923,354.706z'/%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3Cg%3E%3C/g%3E%3C/svg%3E%0A");
 }
-
 .feature__item {
   margin-bottom: 20px;
 }
-
 .feature-item-wrap {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  justify-content: space-between;
+  align-items: center;
 }
-
 .feature-item__title {
   font-size: 24px;
   line-height: 1.6;
 }
-
 .feature-sub__item {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
   opacity: 0.5;
   font-size: 14px;
   line-height: 1.6;
@@ -703,18 +620,11 @@ a {
 
 /* contacts */
 .contacts-wrapper {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  background: url("../img/car/image-3.png") no-repeat right;
+  justify-content: space-between;
+  align-items: center;
+  background: url('../img/car/image-3.png') no-repeat right;
 }
-
 .contacts__descr {
   margin: 0 0 30px 0;
   font-size: 16px;
@@ -727,7 +637,6 @@ a {
   max-width: 492px;
   background-color: #080808;
 }
-
 .form__button {
   margin-top: 40px;
   min-width: 220px;
@@ -741,7 +650,6 @@ a {
   right: 0;
   bottom: 0;
 }
-
 .modal-wrapper {
   position: fixed;
   top: 50%;
@@ -751,8 +659,7 @@ a {
   width: 100%;
   height: 545px;
   max-height: 100%;
-  -webkit-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
   background-color: #080808;
   padding: 71px 57px;
   border: 1px solid #ffffff;
@@ -776,7 +683,6 @@ a {
 .modal__button {
   margin-right: 48px;
 }
-
 .modal__close {
   position: absolute;
   display: block;
